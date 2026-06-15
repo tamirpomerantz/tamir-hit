@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Israeli Data Visualisation Conference 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="hero section-grid" id="top">
+      <div class="hero__sketch" id="hero-sketch" aria-hidden="true"></div>
+
+      <nav class="nav mono-label" aria-label="Primary navigation">
+        <a href="#tickets">Tickets</a>
+        <a href="#program">Program</a>
+        <a href="#register">Register Now</a>
+      </nav>
+
+      <h1>The Israeli<br>Data Visualisation<br>Conference 2026</h1>
+
+      <p class="hero__note mono-label">
+        ISVIS will be held as a full day conference,<br>
+        open to all, on May 17th, 2023.
+      </p>
+
+      <div class="hero__copy">
+        <p>Following the successful ISVIS 2022 at Shenkar, we are very happy to announce that ISVIS, the Israeli information visualization conference, will be gathering again, this year at the University of Haifa.</p>
+        <a class="text-link mono-label" href="#tickets">Register Now <span aria-hidden="true">↓</span></a>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro media-band" aria-label="Conference introduction">
+        <img src="assetes/haifa.png" alt="Aerial view of the University of Haifa campus">
+        <div class="media-band__overlay"></div>
+        <p class="fade-in" data-animate="fade-in">ISVIS will be held as a full day conference, open to all, on May 17th, 2023. During this day, we will continue the ISVIS interdisciplinary tradition and host a wide variety of researchers and practitioners from Israel and abroad for a discussion on the crossroads between design, engineering, communication, cognitive psychology, academia and industry.</p>
+      </section>
+
+      <section class="tickets section-grid" id="tickets" aria-labelledby="tickets-heading">
+        <h2 class="sr-only" id="tickets-heading">Tickets</h2>
+        <a class="ticket-row" href="#register">
+          <span class="ticket-row__meta mono-label">10% Early-Bird discount by May 10th</span>
+          <span class="ticket-row__title">Conference Ticket</span>
+          <span class="ticket-row__price mono-label">180 NIS</span>
+          <span class="ticket-row__cta">Buy Now</span>
+        </a>
+        <a class="ticket-row" href="#register">
+          <span class="ticket-row__meta mono-label">17% Early-Bird discount by May 10th</span>
+          <span class="ticket-row__title">Live Stream Ticket (online)</span>
+          <span class="ticket-row__price mono-label">150 NIS</span>
+          <span class="ticket-row__cta">Buy Now</span>
+        </a>
+        <a class="ticket-row" href="#register">
+          <span class="ticket-row__meta mono-label">20% Early-Bird discount by May 10th</span>
+          <span class="ticket-row__title">Student Ticket</span>
+          <span class="ticket-row__price mono-label">80 NIS (show student card)</span>
+          <span class="ticket-row__cta">Buy Now</span>
+        </a>
+      </section>
+
+      <section class="program section-grid" id="program" aria-labelledby="program-heading">
+        <h2 class="sr-only" id="program-heading">Conference program</h2>
+        <div class="accordion" data-accordion>
+          <article class="talk">
+            <button class="talk__trigger" type="button" aria-expanded="false">
+              <span class="talk__index mono-index">01</span>
+              <span class="talk__title">Ethical data visualization in the age of numbing</span>
+              <span class="talk__icon" aria-hidden="true">↳</span>
+            </button>
+            <div class="talk__panel">
+              <p>How should visualisation makers respond when high-volume data starts to flatten human experience? This talk looks at ethics, empathy, and the small design decisions that keep people visible.</p>
+            </div>
+          </article>
+
+          <article class="talk">
+            <button class="talk__trigger" type="button" aria-expanded="false">
+              <span class="talk__index mono-index">02</span>
+              <span class="talk__title">Data as vulnerable facts</span>
+              <span class="talk__icon" aria-hidden="true">↳</span>
+            </button>
+            <div class="talk__panel">
+              <p>Facts are never weightless. This session follows the ways data is shaped by collection, omission, context, and the people who decide what gets measured.</p>
+            </div>
+          </article>
+
+          <article class="talk is-open">
+            <button class="talk__trigger" type="button" aria-expanded="true">
+              <span class="talk__index mono-index">03</span>
+              <span class="talk__title">The universe is run by chaos. Let's celebrate!</span>
+              <span class="talk__icon" aria-hidden="true">↰</span>
+            </button>
+            <div class="talk__panel">
+              <p>I began my career at Waze, a B2C navigation app. The app relies on concise data visualization in its map design to communicate complex spatial information in a safe, simple, and intuitive manner. Since designing interfaces for driving can be a significant challenge, the map and its layouts go through rigorous research and testing to ensure the utmost safety and quality.</p>
+              <p>After working with B2C maps at Waze for almost a decade, I became the head of design for Sweep, a B2B startup. Sweep offers a powerful no-code editor that enables companies to manage their go-to-market (GTM) strategies on Salesforce. The editor automatically translates intricate business processes into flowchart-like structures on a canvas, allowing users to understand and modify the process.</p>
+              <footer class="speaker">
+                <img src="assetes/person-01.png" alt="Dafna Freidenreich">
+                <span><strong>Dafna Freidenreich</strong> Sweep.io</span>
+              </footer>
+            </div>
+          </article>
+
+          <article class="talk">
+            <button class="talk__trigger" type="button" aria-expanded="false">
+              <span class="talk__index mono-index">04</span>
+              <span class="talk__title">Visual information flows in Infographics</span>
+              <span class="talk__icon" aria-hidden="true">↳</span>
+            </button>
+            <div class="talk__panel">
+              <p>A practical look at sequencing, scale, and hierarchy in explanatory graphics, from first glance through deep reading.</p>
+            </div>
+          </article>
+
+          <article class="talk">
+            <button class="talk__trigger" type="button" aria-expanded="false">
+              <span class="talk__index mono-index">05</span>
+              <span class="talk__title">The blindness and muteness of the data.</span>
+              <span class="talk__icon" aria-hidden="true">↳</span>
+            </button>
+            <div class="talk__panel">
+              <p>Data can point, but it cannot speak for itself. This talk investigates the narrative and political choices that make datasets legible.</p>
+            </div>
+          </article>
+
+          <article class="talk">
+            <button class="talk__trigger" type="button" aria-expanded="false">
+              <span class="talk__index mono-index">06</span>
+              <span class="talk__title">Maps in Waze to Flowcharts in Sweep</span>
+              <span class="talk__icon" aria-hidden="true">↳</span>
+            </button>
+            <div class="talk__panel">
+              <p>From movement through cities to movement through business logic, this session traces how interface patterns migrate between domains.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-grid" id="register">
+      <p class="site-footer__statement">During this day, we will continue the ISVIS interdisciplinary tradition and host a wide variety of researchers and practitioners from Israel and abroad for a discussion on the crossroads between design, engineering, communication, cognitive psychology, academia and industry.</p>
+
+      <div class="footer-meta">
+        <div>
+          <h3>Co-Chairs</h3>
+          <p>Joel Lanir (University of Haifa)</p>
+          <p>Mushon Zer-Aviv (Shenkar)</p>
+          <p>Meira Levy (Shenkar)</p>
+          <p>Yael Albo (University of Haifa)</p>
+        </div>
+        <div>
+          <h3>Website Designed and<br>developed by Tamir<br>Pomerantz</h3>
+        </div>
+        <div>
+          <h3>Backend developed by</h3>
+          <p>Adam Kariv &amp; Camila<br>Labarca</p>
+        </div>
+        <a class="button" href="#tickets">Register Now</a>
+      </div>
+
+      <p class="site-footer__mark">ISVIS2026</p>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
